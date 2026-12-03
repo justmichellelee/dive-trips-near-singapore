@@ -1186,6 +1186,13 @@ body.tx-contour .sea-bg .t1{opacity:.16 !important;-webkit-mask:radial-gradient(
 body.tx-contour .sea-bg .t2{display:none}
 body.tx-contour.deep-sea .sea-bg .t1{opacity:.07 !important}
 .sea-bg .t1{transition:opacity 1s ease}
+
+.ferry-wrap{overflow-x:auto;margin:6px 0}
+table.ferry{width:100%;border-collapse:collapse;font-size:13px;min-width:360px}
+table.ferry th{text-align:left;font:600 11.5px Poppins,sans-serif;color:var(--muted);padding:6px 8px;border-bottom:1px solid #e3ecf5}
+table.ferry td{padding:7px 8px;border-bottom:1px solid #eef3f8;white-space:nowrap}
+table.ferry tr:last-child td{border-bottom:0}
+.ferry-note{font-size:12.5px;color:var(--muted)}
 /* ───── FYI CAROUSEL ───── */
 .fyi-head{display:flex;justify-content:space-between;align-items:center;margin:26px 0 10px;gap:10px}
 .fyi-head h2{font-size:24px;margin:0}
@@ -1916,6 +1923,7 @@ footer .fish{font-size:26px;display:inline-block;animation:swimFooter 6s ease-in
         <h4>Certification</h4><p>${esc(s.certNote)}</p>
         ${s.tips&&s.tips.length?`<h4>Tips</h4>${ul(s.tips)}`:""}`,
       go: `<h4>Getting there from SG</h4>${s.getThere&&s.getThere.length?`<ol>${s.getThere.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:""}
+        ${s.ferries?`<h4>Ferries ⛴️</h4><div class="ferry-wrap"><table class="ferry"><tr><th>Boat</th><th>Price</th><th>From Sanur</th><th>From Penida</th></tr>${s.ferries.rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.price)}</td><td>${esc(r.sanur)}</td><td>${esc(r.penida)}</td></tr>`).join("")}</table></div><p class="ferry-note">${esc(s.ferries.note)} Times show the first–last boat of the day.</p>`:""}
         ${s.fees&&s.fees.length?`<h4>Fees & cash 💵</h4>${ul(s.fees,"cash")}`:""}
         ${s.cost?`<h4>Rough cost</h4><p>${esc(s.cost)}</p>`:""}
         <h4>Ease of booking · ${s.ease}/5</h4><p>${esc(s.easeNote)}</p>

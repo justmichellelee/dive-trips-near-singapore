@@ -35,8 +35,9 @@ window.DIVE_COSTS = {
                 note:"Island resorts are usually full board. Sipadan permits are limited, so book early." },
 
   /* ── Indonesia ── */
-  nusapenida: { flight:[200,400], airport:"DPS", ground:{label:"Transfers + fast boat", lo:35, hi:55}, stay:[25,60,140], dive:60,
-                fees:[{label:"Bali tourist levy", amt:12, per:"trip"}], nights:[2,3,4,5], n:3 },
+  nusapenida: { flight:[200,400], airport:"DPS", ground:{label:"Cab to Sanur + fast boat + bike (return)", lo:55, hi:90}, stay:[25,60,140], dive:60,
+                fees:[{label:"Bali tourism levy", amt:12, per:"trip"},{label:"Nusa Penida island entry", amt:2, per:"trip"},{label:"Marine conservation fee (Rp 100k)", amt:8, per:"day"}], nights:[2,3,4,5], n:3,
+                note:"Ask your dive shop to reserve the ferry (Rp 150–200k each way). Bring rupiah cash for park fees." },
   tulamben:   { flight:[200,400], airport:"DPS", ground:{label:"Driver Bali ⇄ Tulamben", lo:60, hi:90}, stay:[20,50,120], dive:35,
                 fees:[{label:"Bali tourist levy", amt:12, per:"trip"}], nights:[2,3,4,5], n:3 },
   pulauweh:   { flight:[250,450], airport:"BTJ", ground:{label:"Ferry + local transport", lo:25, hi:45}, stay:[20,40,80], dive:33,

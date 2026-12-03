@@ -279,47 +279,161 @@ window.DIVE_SPOTS = [
 
   /* ───────────────────────── INDONESIA ───────────────────────── */
   {
-    id: "nusapenida",
-    photo: "photos/nusapenida.jpg",
-    name: "Nusa Penida & Lembongan (Bali)",
-    country: "Indonesia",
-    type: "weekend",
-    lat: -8.70, lng: 115.47,
-    leave: "1–2",
-    open: [1,2,3,4,5,6,7,8,9,10,11,12],
-    best: [7,8,9,10],
-    cert: "AOW",
-    certNote: "Mola mola usually sit at 25–30m+ and the channel has strong down-currents — AOW and drift experience needed for Crystal Bay. Manta Point is fine for OW.",
-    ease: 5,
-    easeNote: "Many direct SIN–Bali flights daily, 30–45 min fast boat from Sanur, hundreds of dive shops.",
-    tags: ["mola","mantas","coral","sharks"],
-    see: [
-      { what: "Mola mola (ocean sunfish)", where: "Crystal Bay, also Ceningan Wall, Gamat Bay, Manta Point", months: [7,8,9,10], tag: "mola" },
-      { what: "Reef manta rays (year-round)", where: "Manta Point & Manta Bay", tag: "mantas" },
-      { what: "Fast drift dives & healthy coral", where: "Ceningan Wall, Toyapakeh", tag: "coral" },
-      { what: "Whitetip sharks", where: "Around the channel", tag: "sharks" }
+    "id": "nusapenida",
+    "photo": "photos/nusapenida.jpg",
+    "name": "Nusa Penida & Lembongan (Bali)",
+    "country": "Indonesia",
+    "type": "weekend",
+    "lat": -8.7,
+    "lng": 115.47,
+    "leave": "1–2",
+    "open": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
-    getThere: [
-      "Fly SIN → Denpasar (DPS), ~2.5h, many flights a day.",
-      "Drive to Sanur (~30–45 min).",
-      "Fast boat Sanur → Nusa Lembongan or Nusa Penida (~30–45 min). Many shops pick up from Sanur or include it."
+    "best": [
+      7,
+      8,
+      9,
+      10
     ],
-    fees: ["Bali tourist levy for foreigners (paid online/on arrival).", "Small marine park fee per diver, usually in the dive price."],
-    operators: [
-      { name: "Legend Diving (Nusa Penida)", url: "https://www.google.com/search?q=Legend+Diving+Nusa+Penida", note: "PADI centre on Penida" },
-      { name: "Lembongan / Penida dive shops", url: "https://www.padi.com/diving-in/indonesia/", note: "Lots of choice — book a mola-focused trip in season" }
+    "cert": "AOW",
+    "certNote": "Mola mola usually sit at 25–30m+ and the channel has strong down-currents — AOW and drift experience needed for Crystal Bay. Manta Point is fine for OW.",
+    "ease": 5,
+    "easeNote": "Many direct SIN–Bali flights daily, 30–45 min fast boat from Sanur, hundreds of dive shops.",
+    "tags": [
+      "mola",
+      "mantas",
+      "coral",
+      "sharks"
     ],
-    trips: [
-      { name: "Gill Divers (SG)", url: "https://cursosdebuceo.com/pt/centros/singapore/gill-divers/10062", note: "Runs group trips to Bali, Tioman, Sipadan, Raja Ampat, Komodo, Phuket, Koh Tao, Malapascua, Anilao; ask for dates" }
+    "see": [
+      {
+        "what": "Mola mola (ocean sunfish)",
+        "where": "Crystal Bay, also Ceningan Wall, Gamat Bay, Manta Point",
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "tag": "mola"
+      },
+      {
+        "what": "Reef manta rays (year-round)",
+        "where": "Manta Point & Manta Bay",
+        "tag": "mantas"
+      },
+      {
+        "what": "Fast drift dives & healthy coral",
+        "where": "Ceningan Wall, Toyapakeh",
+        "tag": "coral"
+      },
+      {
+        "what": "Whitetip sharks",
+        "where": "Around the channel",
+        "tag": "sharks"
+      }
     ],
-    cost: "Flights ≈ S$200–400 return. Fun dives roughly S$40–60 each.",
-    tips: [
+    "getThere": [
+      "Before you fly: pay the Bali tourism levy online, fill in the e-arrival card, and apply for the visa exemption (all online, a few days ahead).",
+      "Fly SIN → Denpasar (DPS), about 2.5h.",
+      "Cab to Sanur Harbour (the fast-boat terminal on Jalan Matahari Terbit), about 30–45 min.",
+      "Report to your ferry company's counter to swap your booking for a boarding pass, then wait there. Staff usually walk you and your luggage to the boat about 10 min before departure.",
+      "Keep a poncho or umbrella in your bag: the walk from the terminal to the boat isn't sheltered.",
+      "Fast boat to Nusa Penida, about 30–45 min. Tip: buy a drink on board (about Rp 50k) to sit on the upper deck.",
+      "On arrival, buy the Nusa Penida island entry on Trip.com and show the QR code at the harbour.",
+      "Most boats land at Banjar Nyuh. Dive shops like Scuba Junkie are a 2-min scooter ride or 10-min walk away; offer bike drivers about Rp 30–50k."
+    ],
+    "fees": [
+      "Bali tourism levy (foreigners): pay online before you fly.",
+      "Nusa Penida island entry: about Rp 25k per person, on Trip.com, QR checked at the harbour.",
+      "Marine conservation fee: about Rp 100k per diving day (cash).",
+      "Manta Point / Malibu fuel surcharge at some shops: about Rp 150k (cash).",
+      "Bring rupiah cash: only about 3 ATMs on the island take foreign cards, and they can run out at weekends."
+    ],
+    "operators": [
+      {
+        "name": "Scuba Junkie Penida",
+        "url": "https://www.google.com/search?q=Scuba+Junkie+Penida",
+        "note": "Packages with room, breakfast, lunch on dive days and gear, e.g. 4D3N with 9 dives from about Rp 8M with a promo (Nov 2026). Can reserve your ferry."
+      },
+      {
+        "name": "Legend Diving (Nusa Penida)",
+        "url": "https://www.google.com/search?q=Legend+Diving+Nusa+Penida",
+        "note": "PADI centre on Penida"
+      },
+      {
+        "name": "Lembongan / Penida dive shops",
+        "url": "https://www.padi.com/diving-in/indonesia/",
+        "note": "Lots of choice — book a mola-focused trip in season"
+      }
+    ],
+    "trips": [
+      {
+        "name": "Gill Divers (SG)",
+        "url": "https://cursosdebuceo.com/pt/centros/singapore/gill-divers/10062",
+        "note": "Runs group trips to Bali, Tioman, Sipadan, Raja Ampat, Komodo, Phuket, Koh Tao, Malapascua, Anilao; ask for dates"
+      }
+    ],
+    "cost": "Flights ≈ S$200–400 return. Fun dives roughly S$40–60 each.",
+    "tips": [
       "⚠️ Mola season is Jul–Oct (some say late Jun–Nov), NOT December. Dec–Mar brings rough surface and same-day cancellations — plan buffer days.",
       "Even in season, think ~1 sighting per few dives — book 2–3 days of diving.",
-      "Penida is drier than mainland Bali in rainy season."
+      "Penida is drier than mainland Bali in rainy season.",
+      "Last day: check out in the morning, do your dives, then take a late boat back (the last ones leave Penida around 16:30–17:00).",
+      "Dive shop receptions often close around 5pm, so tell them if you'll arrive later."
     ],
-    verify: ["Bali tourist levy amount"],
-    checked: "2026-10"
+    "verify": [
+      "Bali tourist levy amount",
+      "ferry times & prices"
+    ],
+    "checked": "2026-12",
+    "ferries": {
+      "note": "Fast boats Sanur ⇄ Nusa Penida (Banjar Nyuh), per person each way. Timetables change, so confirm with your dive shop. Many shops can reserve the ferry for you, which is often cheaper than booking online.",
+      "rows": [
+        {
+          "name": "Angel Billabong",
+          "price": "Rp 150k",
+          "sanur": "08:00–17:00",
+          "penida": "07:20–16:30"
+        },
+        {
+          "name": "Maruti Express",
+          "price": "Rp 150k",
+          "sanur": "07:30–15:00",
+          "penida": "12:30–17:00"
+        },
+        {
+          "name": "Semabu Hills",
+          "price": "Rp 150k",
+          "sanur": "07:30–15:00",
+          "penida": "08:00–17:00"
+        },
+        {
+          "name": "Axe Stone",
+          "price": "Rp 175k",
+          "sanur": "07:30–15:30",
+          "penida": "09:15–17:00"
+        },
+        {
+          "name": "The Angkal",
+          "price": "Rp 200k",
+          "sanur": "07:00–15:30",
+          "penida": "08:00–17:00"
+        }
+      ]
+    }
   },
 
   {
